@@ -1,0 +1,415 @@
+# this is an auto generated file. This will be overwritten
+mutation CreateAddress(
+  $input: CreateAddressInput!
+  $condition: ModelAddressConditionInput
+) {
+  createAddress(input: $input, condition: $condition) {
+    id
+    addrLine1
+    addrLine2
+    zipcode
+    city
+    state
+    owner
+    createdAt
+    updatedAt
+  }
+}
+mutation UpdateAddress(
+  $input: UpdateAddressInput!
+  $condition: ModelAddressConditionInput
+) {
+  updateAddress(input: $input, condition: $condition) {
+    id
+    addrLine1
+    addrLine2
+    zipcode
+    city
+    state
+    owner
+    createdAt
+    updatedAt
+  }
+}
+mutation DeleteAddress(
+  $input: DeleteAddressInput!
+  $condition: ModelAddressConditionInput
+) {
+  deleteAddress(input: $input, condition: $condition) {
+    id
+    addrLine1
+    addrLine2
+    zipcode
+    city
+    state
+    owner
+    createdAt
+    updatedAt
+  }
+}
+mutation CreateProfile(
+  $input: CreateProfileInput!
+  $condition: ModelProfileConditionInput
+) {
+  createProfile(input: $input, condition: $condition) {
+    id
+    firstname
+    lastname
+    idcode
+    userType
+    bio
+    status
+    emoji
+    profilePic {
+      ...S3Object
+    }
+    owner
+    hair
+    eye
+    height
+    phoneNum
+    addressObj {
+      id
+      addrLine1
+      addrLine2
+      zipcode
+      city
+      state
+      owner
+      createdAt
+      updatedAt
+    }
+    groupObj {
+      id
+      groupType
+      owner
+      createdAt
+      updatedAt
+    }
+    createdAt
+    updatedAt
+  }
+}
+mutation UpdateProfile(
+  $input: UpdateProfileInput!
+  $condition: ModelProfileConditionInput
+) {
+  updateProfile(input: $input, condition: $condition) {
+    id
+    firstname
+    lastname
+    idcode
+    userType
+    bio
+    status
+    emoji
+    profilePic {
+      ...S3Object
+    }
+    owner
+    hair
+    eye
+    height
+    phoneNum
+    addressObj {
+      id
+      addrLine1
+      addrLine2
+      zipcode
+      city
+      state
+      owner
+      createdAt
+      updatedAt
+    }
+    groupObj {
+      id
+      groupType
+      owner
+      createdAt
+      updatedAt
+    }
+    createdAt
+    updatedAt
+  }
+}
+mutation DeleteProfile(
+  $input: DeleteProfileInput!
+  $condition: ModelProfileConditionInput
+) {
+  deleteProfile(input: $input, condition: $condition) {
+    id
+    firstname
+    lastname
+    idcode
+    userType
+    bio
+    status
+    emoji
+    profilePic {
+      ...S3Object
+    }
+    owner
+    hair
+    eye
+    height
+    phoneNum
+    addressObj {
+      id
+      addrLine1
+      addrLine2
+      zipcode
+      city
+      state
+      owner
+      createdAt
+      updatedAt
+    }
+    groupObj {
+      id
+      groupType
+      owner
+      createdAt
+      updatedAt
+    }
+    createdAt
+    updatedAt
+  }
+}
+mutation CreateCardOwner(
+  $input: CreateCardOwnerInput!
+  $condition: ModelCardOwnerConditionInput
+) {
+  createCardOwner(input: $input, condition: $condition) {
+    id
+    idcode
+    profileID
+    idpic {
+      ...S3Object
+    }
+    idcardType
+    owner
+    profileObj {
+      id
+      firstname
+      lastname
+      idcode
+      userType
+      bio
+      status
+      emoji
+      profilePic {
+        ...S3Object
+      }
+      owner
+      hair
+      eye
+      height
+      phoneNum
+      addressObj {
+        id
+        addrLine1
+        addrLine2
+        zipcode
+        city
+        state
+        owner
+        createdAt
+        updatedAt
+      }
+      groupObj {
+        id
+        groupType
+        owner
+        createdAt
+        updatedAt
+      }
+      createdAt
+      updatedAt
+    }
+    createdAt
+    updatedAt
+  }
+}
+mutation UpdateCardOwner(
+  $input: UpdateCardOwnerInput!
+  $condition: ModelCardOwnerConditionInput
+) {
+  updateCardOwner(input: $input, condition: $condition) {
+    id
+    idcode
+    profileID
+    idpic {
+      ...S3Object
+    }
+    idcardType
+    owner
+    profileObj {
+      id
+      firstname
+      lastname
+      idcode
+      userType
+      bio
+      status
+      emoji
+      profilePic {
+        ...S3Object
+      }
+      owner
+      hair
+      eye
+      height
+      phoneNum
+      addressObj {
+        id
+        addrLine1
+        addrLine2
+        zipcode
+        city
+        state
+        owner
+        createdAt
+        updatedAt
+      }
+      groupObj {
+        id
+        groupType
+        owner
+        createdAt
+        updatedAt
+      }
+      createdAt
+      updatedAt
+    }
+    createdAt
+    updatedAt
+  }
+}
+mutation DeleteCardOwner(
+  $input: DeleteCardOwnerInput!
+  $condition: ModelCardOwnerConditionInput
+) {
+  deleteCardOwner(input: $input, condition: $condition) {
+    id
+    idcode
+    profileID
+    idpic {
+      ...S3Object
+    }
+    idcardType
+    owner
+    profileObj {
+      id
+      firstname
+      lastname
+      idcode
+      userType
+      bio
+      status
+      emoji
+      profilePic {
+        ...S3Object
+      }
+      owner
+      hair
+      eye
+      height
+      phoneNum
+      addressObj {
+        id
+        addrLine1
+        addrLine2
+        zipcode
+        city
+        state
+        owner
+        createdAt
+        updatedAt
+      }
+      groupObj {
+        id
+        groupType
+        owner
+        createdAt
+        updatedAt
+      }
+      createdAt
+      updatedAt
+    }
+    createdAt
+    updatedAt
+  }
+}
+mutation CreateUserGroup(
+  $input: CreateUserGroupInput!
+  $condition: ModelUserGroupConditionInput
+) {
+  createUserGroup(input: $input, condition: $condition) {
+    id
+    groupType
+    owner
+    createdAt
+    updatedAt
+  }
+}
+mutation UpdateUserGroup(
+  $input: UpdateUserGroupInput!
+  $condition: ModelUserGroupConditionInput
+) {
+  updateUserGroup(input: $input, condition: $condition) {
+    id
+    groupType
+    owner
+    createdAt
+    updatedAt
+  }
+}
+mutation DeleteUserGroup(
+  $input: DeleteUserGroupInput!
+  $condition: ModelUserGroupConditionInput
+) {
+  deleteUserGroup(input: $input, condition: $condition) {
+    id
+    groupType
+    owner
+    createdAt
+    updatedAt
+  }
+}
+mutation CreateDriversLicense(
+  $input: CreateDriversLicenseInput!
+  $condition: ModelDriversLicenseConditionInput
+) {
+  createDriversLicense(input: $input, condition: $condition) {
+    id
+    rawDLData
+    owner
+    createdAt
+    updatedAt
+  }
+}
+mutation UpdateDriversLicense(
+  $input: UpdateDriversLicenseInput!
+  $condition: ModelDriversLicenseConditionInput
+) {
+  updateDriversLicense(input: $input, condition: $condition) {
+    id
+    rawDLData
+    owner
+    createdAt
+    updatedAt
+  }
+}
+mutation DeleteDriversLicense(
+  $input: DeleteDriversLicenseInput!
+  $condition: ModelDriversLicenseConditionInput
+) {
+  deleteDriversLicense(input: $input, condition: $condition) {
+    id
+    rawDLData
+    owner
+    createdAt
+    updatedAt
+  }
+}

@@ -1,0 +1,6 @@
+framework module Pods_iva_base_ivaccess_ivaccessUITests {
+  umbrella header "Pods-iva-base-ivaccess-ivaccessUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}

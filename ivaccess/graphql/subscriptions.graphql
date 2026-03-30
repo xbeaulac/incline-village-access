@@ -1,0 +1,370 @@
+# this is an auto generated file. This will be overwritten
+subscription OnCreateAddress {
+  onCreateAddress {
+    id
+    addrLine1
+    addrLine2
+    zipcode
+    city
+    state
+    owner
+    createdAt
+    updatedAt
+  }
+}
+subscription OnUpdateAddress {
+  onUpdateAddress {
+    id
+    addrLine1
+    addrLine2
+    zipcode
+    city
+    state
+    owner
+    createdAt
+    updatedAt
+  }
+}
+subscription OnDeleteAddress {
+  onDeleteAddress {
+    id
+    addrLine1
+    addrLine2
+    zipcode
+    city
+    state
+    owner
+    createdAt
+    updatedAt
+  }
+}
+subscription OnCreateProfile {
+  onCreateProfile {
+    id
+    firstname
+    lastname
+    idcode
+    userType
+    bio
+    status
+    emoji
+    profilePic {
+      ...S3Object
+    }
+    owner
+    hair
+    eye
+    height
+    phoneNum
+    addressObj {
+      id
+      addrLine1
+      addrLine2
+      zipcode
+      city
+      state
+      owner
+      createdAt
+      updatedAt
+    }
+    groupObj {
+      id
+      groupType
+      owner
+      createdAt
+      updatedAt
+    }
+    createdAt
+    updatedAt
+  }
+}
+subscription OnUpdateProfile {
+  onUpdateProfile {
+    id
+    firstname
+    lastname
+    idcode
+    userType
+    bio
+    status
+    emoji
+    profilePic {
+      ...S3Object
+    }
+    owner
+    hair
+    eye
+    height
+    phoneNum
+    addressObj {
+      id
+      addrLine1
+      addrLine2
+      zipcode
+      city
+      state
+      owner
+      createdAt
+      updatedAt
+    }
+    groupObj {
+      id
+      groupType
+      owner
+      createdAt
+      updatedAt
+    }
+    createdAt
+    updatedAt
+  }
+}
+subscription OnDeleteProfile {
+  onDeleteProfile {
+    id
+    firstname
+    lastname
+    idcode
+    userType
+    bio
+    status
+    emoji
+    profilePic {
+      ...S3Object
+    }
+    owner
+    hair
+    eye
+    height
+    phoneNum
+    addressObj {
+      id
+      addrLine1
+      addrLine2
+      zipcode
+      city
+      state
+      owner
+      createdAt
+      updatedAt
+    }
+    groupObj {
+      id
+      groupType
+      owner
+      createdAt
+      updatedAt
+    }
+    createdAt
+    updatedAt
+  }
+}
+subscription OnCreateCardOwner {
+  onCreateCardOwner {
+    id
+    idcode
+    profileID
+    idpic {
+      ...S3Object
+    }
+    idcardType
+    owner
+    profileObj {
+      id
+      firstname
+      lastname
+      idcode
+      userType
+      bio
+      status
+      emoji
+      profilePic {
+        ...S3Object
+      }
+      owner
+      hair
+      eye
+      height
+      phoneNum
+      addressObj {
+        id
+        addrLine1
+        addrLine2
+        zipcode
+        city
+        state
+        owner
+        createdAt
+        updatedAt
+      }
+      groupObj {
+        id
+        groupType
+        owner
+        createdAt
+        updatedAt
+      }
+      createdAt
+      updatedAt
+    }
+    createdAt
+    updatedAt
+  }
+}
+subscription OnUpdateCardOwner {
+  onUpdateCardOwner {
+    id
+    idcode
+    profileID
+    idpic {
+      ...S3Object
+    }
+    idcardType
+    owner
+    profileObj {
+      id
+      firstname
+      lastname
+      idcode
+      userType
+      bio
+      status
+      emoji
+      profilePic {
+        ...S3Object
+      }
+      owner
+      hair
+      eye
+      height
+      phoneNum
+      addressObj {
+        id
+        addrLine1
+        addrLine2
+        zipcode
+        city
+        state
+        owner
+        createdAt
+        updatedAt
+      }
+      groupObj {
+        id
+        groupType
+        owner
+        createdAt
+        updatedAt
+      }
+      createdAt
+      updatedAt
+    }
+    createdAt
+    updatedAt
+  }
+}
+subscription OnDeleteCardOwner {
+  onDeleteCardOwner {
+    id
+    idcode
+    profileID
+    idpic {
+      ...S3Object
+    }
+    idcardType
+    owner
+    profileObj {
+      id
+      firstname
+      lastname
+      idcode
+      userType
+      bio
+      status
+      emoji
+      profilePic {
+        ...S3Object
+      }
+      owner
+      hair
+      eye
+      height
+      phoneNum
+      addressObj {
+        id
+        addrLine1
+        addrLine2
+        zipcode
+        city
+        state
+        owner
+        createdAt
+        updatedAt
+      }
+      groupObj {
+        id
+        groupType
+        owner
+        createdAt
+        updatedAt
+      }
+      createdAt
+      updatedAt
+    }
+    createdAt
+    updatedAt
+  }
+}
+subscription OnCreateUserGroup {
+  onCreateUserGroup {
+    id
+    groupType
+    owner
+    createdAt
+    updatedAt
+  }
+}
+subscription OnUpdateUserGroup {
+  onUpdateUserGroup {
+    id
+    groupType
+    owner
+    createdAt
+    updatedAt
+  }
+}
+subscription OnDeleteUserGroup {
+  onDeleteUserGroup {
+    id
+    groupType
+    owner
+    createdAt
+    updatedAt
+  }
+}
+subscription OnCreateDriversLicense {
+  onCreateDriversLicense {
+    id
+    rawDLData
+    owner
+    createdAt
+    updatedAt
+  }
+}
+subscription OnUpdateDriversLicense {
+  onUpdateDriversLicense {
+    id
+    rawDLData
+    owner
+    createdAt
+    updatedAt
+  }
+}
+subscription OnDeleteDriversLicense {
+  onDeleteDriversLicense {
+    id
+    rawDLData
+    owner
+    createdAt
+    updatedAt
+  }
+}

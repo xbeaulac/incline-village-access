@@ -1,0 +1,10 @@
+[
+  {
+    "barcodeText": "abc123",
+    "name": "Chad Beaulac",
+    "idType": 0,
+    "validStartDate": null,
+    "validThroughDate": null,
+    "primary": true
+  }
+]

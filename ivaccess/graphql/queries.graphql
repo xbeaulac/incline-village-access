@@ -1,0 +1,295 @@
+# this is an auto generated file. This will be overwritten
+query GetAddress($id: ID!) {
+  getAddress(id: $id) {
+    id
+    addrLine1
+    addrLine2
+    zipcode
+    city
+    state
+    owner
+    createdAt
+    updatedAt
+  }
+}
+query ListAddresss(
+  $filter: ModelAddressFilterInput
+  $limit: Int
+  $nextToken: String
+) {
+  listAddresss(filter: $filter, limit: $limit, nextToken: $nextToken) {
+    items {
+      id
+      addrLine1
+      addrLine2
+      zipcode
+      city
+      state
+      owner
+      createdAt
+      updatedAt
+    }
+    nextToken
+  }
+}
+query GetProfile($id: ID!) {
+  getProfile(id: $id) {
+    id
+    firstname
+    lastname
+    idcode
+    userType
+    bio
+    status
+    emoji
+    profilePic {
+      ...S3Object
+    }
+    owner
+    hair
+    eye
+    height
+    phoneNum
+    addressObj {
+      id
+      addrLine1
+      addrLine2
+      zipcode
+      city
+      state
+      owner
+      createdAt
+      updatedAt
+    }
+    groupObj {
+      id
+      groupType
+      owner
+      createdAt
+      updatedAt
+    }
+    createdAt
+    updatedAt
+  }
+}
+query ListProfiles(
+  $id: ID
+  $filter: ModelProfileFilterInput
+  $limit: Int
+  $nextToken: String
+  $sortDirection: ModelSortDirection
+) {
+  listProfiles(
+    id: $id
+    filter: $filter
+    limit: $limit
+    nextToken: $nextToken
+    sortDirection: $sortDirection
+  ) {
+    items {
+      id
+      firstname
+      lastname
+      idcode
+      userType
+      bio
+      status
+      emoji
+      profilePic {
+        ...S3Object
+      }
+      owner
+      hair
+      eye
+      height
+      phoneNum
+      addressObj {
+        id
+        addrLine1
+        addrLine2
+        zipcode
+        city
+        state
+        owner
+        createdAt
+        updatedAt
+      }
+      groupObj {
+        id
+        groupType
+        owner
+        createdAt
+        updatedAt
+      }
+      createdAt
+      updatedAt
+    }
+    nextToken
+  }
+}
+query GetCardOwner($id: ID!, $idcode: String!) {
+  getCardOwner(id: $id, idcode: $idcode) {
+    id
+    idcode
+    profileID
+    idpic {
+      ...S3Object
+    }
+    idcardType
+    owner
+    profileObj {
+      id
+      firstname
+      lastname
+      idcode
+      userType
+      bio
+      status
+      emoji
+      profilePic {
+        ...S3Object
+      }
+      owner
+      hair
+      eye
+      height
+      phoneNum
+      addressObj {
+        id
+        addrLine1
+        addrLine2
+        zipcode
+        city
+        state
+        owner
+        createdAt
+        updatedAt
+      }
+      groupObj {
+        id
+        groupType
+        owner
+        createdAt
+        updatedAt
+      }
+      createdAt
+      updatedAt
+    }
+    createdAt
+    updatedAt
+  }
+}
+query ListCardOwners(
+  $id: ID
+  $idcode: ModelStringKeyConditionInput
+  $filter: ModelCardOwnerFilterInput
+  $limit: Int
+  $nextToken: String
+  $sortDirection: ModelSortDirection
+) {
+  listCardOwners(
+    id: $id
+    idcode: $idcode
+    filter: $filter
+    limit: $limit
+    nextToken: $nextToken
+    sortDirection: $sortDirection
+  ) {
+    items {
+      id
+      idcode
+      profileID
+      idpic {
+        ...S3Object
+      }
+      idcardType
+      owner
+      profileObj {
+        id
+        firstname
+        lastname
+        idcode
+        userType
+        bio
+        status
+        emoji
+        owner
+        hair
+        eye
+        height
+        phoneNum
+        createdAt
+        updatedAt
+      }
+      createdAt
+      updatedAt
+    }
+    nextToken
+  }
+}
+query GetUserGroup($id: ID!) {
+  getUserGroup(id: $id) {
+    id
+    groupType
+    owner
+    createdAt
+    updatedAt
+  }
+}
+query ListUserGroups(
+  $id: ID
+  $filter: ModelUserGroupFilterInput
+  $limit: Int
+  $nextToken: String
+  $sortDirection: ModelSortDirection
+) {
+  listUserGroups(
+    id: $id
+    filter: $filter
+    limit: $limit
+    nextToken: $nextToken
+    sortDirection: $sortDirection
+  ) {
+    items {
+      id
+      groupType
+      owner
+      createdAt
+      updatedAt
+    }
+    nextToken
+  }
+}
+query GetDriversLicense($id: ID!) {
+  getDriversLicense(id: $id) {
+    id
+    rawDLData
+    owner
+    createdAt
+    updatedAt
+  }
+}
+query ListDriversLicenses(
+  $id: ID
+  $filter: ModelDriversLicenseFilterInput
+  $limit: Int
+  $nextToken: String
+  $sortDirection: ModelSortDirection
+) {
+  listDriversLicenses(
+    id: $id
+    filter: $filter
+    limit: $limit
+    nextToken: $nextToken
+    sortDirection: $sortDirection
+  ) {
+    items {
+      id
+      rawDLData
+      owner
+      createdAt
+      updatedAt
+    }
+    nextToken
+  }
+}

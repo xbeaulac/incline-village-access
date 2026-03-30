@@ -1,0 +1,24 @@
+{
+  "configurations" : [
+    {
+      "id" : "18F0E280-A10D-4C43-A3CD-7B429C70CEB4",
+      "name" : "Configuration 1",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:ivaccess.xcodeproj",
+        "identifier" : "D8DFB54924549AEF00C0C005",
+        "name" : "ivaccessTests"
+      }
+    }
+  ],
+  "version" : 1
+}
